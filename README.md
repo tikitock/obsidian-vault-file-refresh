@@ -81,8 +81,8 @@ If a file still isn't showing up, run **Refresh vault now** from the command pal
 ## Support
 
 Straight from the solar-powered TikiBarge, tools that don't exist that should make me nuts 🐒!
-If you feel the same, shoot me a message and keep the Kittehs in kibble:
-[Support me on Ko-fi](https://ko-fi.com/labtopia).
+If you feel the same, shoot me a message and help keep the farm running:
+[Keep the farm running](https://square.link/u/TN2BPwXp).
 
 ## Contributing
 
@@ -91,7 +91,3 @@ Issues and pull requests welcome. Please open an issue before submitting a PR fo
 ## License
 
 MIT
-
----
-
-☕ [Support this project on Ko-fi](https://ko-fi.com/labtopia)
